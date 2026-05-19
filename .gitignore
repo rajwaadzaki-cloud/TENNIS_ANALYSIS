@@ -1,0 +1,49 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environment
+.venv/
+venv/
+env/
+ENV/
+
+# YOLO model weights (file besar)
+*.pt
+*.weights
+runs/
+
+# Input & output videos (file besar)
+input_videos/
+output_videos/
+
+# Tracker stubs (cache pickle files)
+tracker_stubs/
+
+# Gambar hasil keypoint (bisa di-generate ulang)
+keypoints_overlay.png
+keypoints_refined.png
+keypoints_tuned.png
+
+# Log / output text
+output_inspect.txt
+visualize_output.txt
+
+# IDE & OS
+.vscode/
+.idea/
+*.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment variables
+.env
