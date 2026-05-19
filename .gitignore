@@ -18,11 +18,10 @@ ENV/
 # YOLO model weights (file besar)
 *.pt
 *.weights
-runs/
 
-# Input & output videos (file besar)
-input_videos/
-output_videos/
+# Input videos - exclude training dataset, include only main video
+input_videos/training/
+# output_videos dan runs sekarang di-include
 
 # Tracker stubs (cache pickle files)
 tracker_stubs/
